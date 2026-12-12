@@ -2,7 +2,7 @@
 
 **只让 AI 改标题，它却顺手把集合时间从 10 点改成了 11 点。** Loom 会在 DeepSeek Harness 的回复下方标出这类越界改动，并在右侧栏提供前后两版原文对照。
 
-[下载 0.7.1 Beta 安装包](https://github.com/t4ngk1ng-droid/dsh-loom/releases/download/v0.7.2/dsh-loom-0.7.2.tgz) · [版本说明与校验文件](https://github.com/t4ngk1ng-droid/dsh-loom/releases/tag/v0.7.2) · [完整使用指南](https://github.com/t4ngk1ng-droid/dsh-loom/blob/v0.7.2/docs/GUIDE.md) · [反馈问题](https://github.com/t4ngk1ng-droid/dsh-loom/issues)
+[下载 0.7.2 Beta 安装包](https://github.com/t4ngk1ng-droid/dsh-loom/releases/download/v0.7.2/dsh-loom-0.7.2.tgz) · [版本说明与校验文件](https://github.com/t4ngk1ng-droid/dsh-loom/releases/tag/v0.7.2) · [完整使用指南](https://github.com/t4ngk1ng-droid/dsh-loom/blob/v0.7.2/docs/GUIDE.md) · [反馈问题](https://github.com/t4ngk1ng-droid/dsh-loom/issues)
 
 *Loom is a review and revision assistant for DeepSeek Harness. It compares drafts, flags unintended changes to protected text, and can delegate replies to a separate model session for review. The UI and checking rules focus on Chinese.*
 
