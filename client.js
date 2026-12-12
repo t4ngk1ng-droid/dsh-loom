@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id:'dsh-loom',
+  id:'@t4ngk1ng/dsh-loom',
   factory(require){
     const React=require('react')
     const {createElement:h,useState,useEffect,useRef}=React

@@ -2,11 +2,11 @@
 
 **只让 AI 改标题，它却顺手把集合时间从 10 点改成了 11 点。** Loom 会在 DeepSeek Harness 的回复下方标出这类越界改动，并在右侧栏提供前后两版原文对照。
 
-[下载 0.7.1 Beta 安装包](https://github.com/t4ngk1ng-droid/dsh-loom/releases/download/v0.7.1/dsh-loom-0.7.1.tgz) · [版本说明与校验文件](https://github.com/t4ngk1ng-droid/dsh-loom/releases/tag/v0.7.1) · [完整使用指南](https://github.com/t4ngk1ng-droid/dsh-loom/blob/v0.7.1/docs/GUIDE.md) · [反馈问题](https://github.com/t4ngk1ng-droid/dsh-loom/issues)
+[下载 0.7.1 Beta 安装包](https://github.com/t4ngk1ng-droid/dsh-loom/releases/download/v0.7.2/dsh-loom-0.7.2.tgz) · [版本说明与校验文件](https://github.com/t4ngk1ng-droid/dsh-loom/releases/tag/v0.7.2) · [完整使用指南](https://github.com/t4ngk1ng-droid/dsh-loom/blob/v0.7.2/docs/GUIDE.md) · [反馈问题](https://github.com/t4ngk1ng-droid/dsh-loom/issues)
 
 *Loom is a review and revision assistant for DeepSeek Harness. It compares drafts, flags unintended changes to protected text, and can delegate replies to a separate model session for review. The UI and checking rules focus on Chinese.*
 
-![用户只要求修改标题，Loom 对照两版正文并指出集合时间也变了](https://raw.githubusercontent.com/t4ngk1ng-droid/dsh-loom/v0.7.1/docs/only-title.png)
+![用户只要求修改标题，Loom 对照两版正文并指出集合时间也变了](https://raw.githubusercontent.com/t4ngk1ng-droid/dsh-loom/v0.7.2/docs/only-title.png)
 
 *截图使用虚构对话与模拟用量，展示 DSH 组件中的越界提醒与原文对照。*
 
@@ -36,7 +36,7 @@
 | “数字别动，只改语气。” | **数字与量词核对**：核对数字、顺序，以及部分单位、对象和范围（例如把“每场 30 人”改成“每天 30 人”）。 |
 | “写一条能直接发的校车通知，只给正文，不超过 18 字。” | **格式与正文检查**：检查整条回复的长度、明显空位与额外说明；有明确分界时提供可直接复制的连续原文预览。 |
 
-![校车通知多出写作说明，用户可以预览并复制通知原文](https://raw.githubusercontent.com/t4ngk1ng-droid/dsh-loom/v0.7.1/docs/body-preview.png)
+![校车通知多出写作说明，用户可以预览并复制通知原文](https://raw.githubusercontent.com/t4ngk1ng-droid/dsh-loom/v0.7.2/docs/body-preview.png)
 
 ## 复核如何工作
 
@@ -62,7 +62,7 @@
 - **适用范围**：目前主要面向中文纯文本改稿、通知撰写与简单数量核对。
 - **已知局限**：长文、附件、复杂推导、指代变化与部分单位变化仍可能漏检或误报。未出现提醒不代表全文无误；目前也尚未证实开启协作能稳定提高质量或节省费用。
 - **问题反馈**：欢迎在 [Issues](https://github.com/t4ngk1ng-droid/dsh-loom/issues) 提交脱敏示例，请附带 DSH 与 Loom 版本、所用模型、开关状态、最短复现步骤及预期结果。请勿附带密钥、完整私人对话或账号信息。
-- **第三方声明**：部分中文单位名称来自 Microsoft Recognizers-Text，出处和对应许可见 [第三方声明](https://github.com/t4ngk1ng-droid/dsh-loom/blob/v0.7.1/THIRD-PARTY-NOTICES.txt)。
+- **第三方声明**：部分中文单位名称来自 Microsoft Recognizers-Text，出处和对应许可见 [第三方声明](https://github.com/t4ngk1ng-droid/dsh-loom/blob/v0.7.2/THIRD-PARTY-NOTICES.txt)。
 
 ## 许可证与收录
 

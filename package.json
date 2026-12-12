@@ -1,6 +1,6 @@
 {
   "name": "@t4ngk1ng/dsh-loom",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "description": "Loom · DeepSeek Harness (DSH) 会话复核插件：标出越界改稿、核对数字与正文约束，支持按需独立复核与原稿对照",
   "license": "Apache-2.0",
   "keywords": [
