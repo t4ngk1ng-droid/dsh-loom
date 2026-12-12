@@ -14,8 +14,8 @@ Loom is a review and revision assistant for DeepSeek Harness. It compares drafts
 
 已在 Windows 上使用 DSH 桌面版 `0.2.1-rc.2` 的组件测试。其他版本和平台尚未逐一验证。无需单独启动服务。
 
-1. 下载上方的 `dsh-loom-0.7.1.tgz`，保留压缩包格式。
-2. 在 DSH 中打开「插件管理 → 添加插件 → 安装第三方插件」，在「包名或地址」填入文件的完整本地路径。按提示启用，必要时重启 DSH。
+1. **Web profile（推荐）**：终端运行 `dsh plugin --profile web add @t4ngk1ng/dsh-loom`，然后重启 DSH。
+2. **桌面版**：在 DSH 中打开「插件管理 → 添加插件 → 安装第三方插件」，在「包名或地址」填入 `@t4ngk1ng/dsh-loom`；也可以下载上方的 `.tgz` 填入本地完整路径。按提示启用，必要时重启 DSH。
 3. 发送 `/loom demo` 先看本地核对示例。此命令不调用模型。
 4. 在主会话的输入框旁打开「自主协作」，或输入 `/loom on`。只想用程序核对时，输入 `/loom limit 0` 禁用 Loom 子任务。正常聊天仍会调用主模型。
 
@@ -54,3 +54,9 @@ Loom is a review and revision assistant for DeepSeek Harness. It compares drafts
 欢迎在 [Issues](https://github.com/t4ngk1ng-droid/dsh-loom/issues) 提交脱敏示例。请附 DSH 和 Loom 版本、模型、开关状态、最短复现步骤及预期结果。请勿附带密钥、完整私人对话或账号信息。
 
 部分中文单位名称来自 Microsoft Recognizers-Text。出处和对应许可见 [第三方声明](https://github.com/t4ngk1ng-droid/dsh-loom/blob/v0.7.1/THIRD-PARTY-NOTICES.txt)。
+
+## 许可证与收录
+
+Apache License 2.0，全文见 [LICENSE](LICENSE)。
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。

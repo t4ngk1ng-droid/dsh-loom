@@ -1,7 +1,28 @@
 {
-  "name": "dsh-loom",
+  "name": "@t4ngk1ng/dsh-loom",
   "version": "0.7.1",
   "description": "Loom · 会话内自主协作，按需分工、独立复核、争议核验和原稿保护",
+  "license": "Apache-2.0",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-plugins",
+    "deepseek-harness",
+    "dsh",
+    "deepseek",
+    "cordis",
+    "collaboration",
+    "review",
+    "自主协作",
+    "会话复核"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/t4ngk1ng-droid/dsh-loom.git"
+  },
+  "homepage": "https://github.com/t4ngk1ng-droid/dsh-loom#readme",
+  "bugs": {
+    "url": "https://github.com/t4ngk1ng-droid/dsh-loom/issues"
+  },
   "type": "module",
   "main": "index.js",
   "exports": {
@@ -29,7 +50,8 @@
     "trace.js",
     "usage.js",
     "cordis.patch.yml",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "engines": {
     "node": ">=22.15.0",
