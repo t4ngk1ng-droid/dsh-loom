@@ -1,0 +1,52 @@
+{
+  "name": "dsh-loom",
+  "version": "0.7.1",
+  "description": "Loom · 会话内自主协作，按需分工、独立复核、争议核验和原稿保护",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "logic.js",
+    "board.js",
+    "review.js",
+    "audit.js",
+    "count.js",
+    "decision.js",
+    "delivery.js",
+    "verify.js",
+    "follow.js",
+    "intent.js",
+    "changes.js",
+    "quantity.js",
+    "units.js",
+    "THIRD-PARTY-NOTICES.txt",
+    "trace.js",
+    "usage.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.15.0",
+    "dsh": ">=0.2.1-rc.2 <0.3.0"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ],
+      "platform": "web"
+    }
+  }
+}
